@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Розклад занять</title>
+    <style>
+        .schedule {
+            display: grid;
+            grid-template-columns: 100px 200px 200px;
+            grid-template-areas:
+                "time monday tuesday"
+                "hour lesson1 lesson2";
+            gap: 8px;
+        }
+
+        .schedule div {
+            padding: 15px;
+            background: #e2e8f0;
+            text-align: center;
+        }
+
+        .time { grid-area: time; }
+        .monday { grid-area: monday; }
+        .tuesday { grid-area: tuesday; }
+        .hour { grid-area: hour; }
+        .lesson1 { grid-area: lesson1; }
+        .lesson2 { grid-area: lesson2; }
+    </style>
+</head>
+<body>
+    <h1>Розклад занять</h1>
+    <div class="schedule">
+        <div class="time">Час</div>
+        <div class="monday">Понеділок</div>
+        <div class="tuesday">Вівторок</div>
+        <div class="hour">10:30</div>
+        <div class="lesson1">СМП</div>
+        <div class="lesson2">Англійська мова</div>
+    </div>
+</body>
+</html>
