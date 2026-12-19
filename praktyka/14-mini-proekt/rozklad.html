@@ -1,41 +1,64 @@
+
 <!DOCTYPE html>
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Розклад занять</title>
     <style>
+        body { font-family: Arial, sans-serif; background: #f8fafc; color: #334155; padding: 30px; }
+        h1, p { text-align: center; }
         .schedule {
             display: grid;
-            grid-template-columns: 100px 200px 200px;
+            grid-template-columns: 90px repeat(5, 1fr);
             grid-template-areas:
-                "time monday tuesday"
-                "hour lesson1 lesson2";
+                "time mon tue wed thu fri"
+                "t1 a1 b1 c1 d1 e1"
+                "t2 a2 b2 c2 d2 e2"
+                "t3 a3 b3 c3 d3 e3";
             gap: 8px;
+            max-width: 1100px;
+            margin: 30px auto;
         }
-
-        .schedule div {
-            padding: 15px;
-            background: #e2e8f0;
-            text-align: center;
-        }
-
-        .time { grid-area: time; }
-        .monday { grid-area: monday; }
-        .tuesday { grid-area: tuesday; }
-        .hour { grid-area: hour; }
-        .lesson1 { grid-area: lesson1; }
-        .lesson2 { grid-area: lesson2; }
+        .schedule div { padding: 22px 8px; border-radius: 6px; text-align: center; }
+        .header { background: #334155; color: white; font-weight: bold; }
+        .hour { background: #e2e8f0; font-weight: bold; }
+        .smp { background: #ddd6fe; }
+        .english { background: #fef3c7; }
+        .security { background: #bfdbfe; }
+        .technology { background: #bbf7d0; }
+        .polish { background: #fbcfe8; }
+        .empty { background: #f1f5f9; }
     </style>
 </head>
 <body>
     <h1>Розклад занять</h1>
+    <p>3 курс · Інформаційні технології</p>
     <div class="schedule">
-        <div class="time">Час</div>
-        <div class="monday">Понеділок</div>
-        <div class="tuesday">Вівторок</div>
-        <div class="hour">10:30</div>
-        <div class="lesson1">СМП</div>
-        <div class="lesson2">Англійська мова</div>
+        <div class="header" style="grid-area: time">Час</div>
+        <div class="header" style="grid-area: mon">Понеділок</div>
+        <div class="header" style="grid-area: tue">Вівторок</div>
+        <div class="header" style="grid-area: wed">Середа</div>
+        <div class="header" style="grid-area: thu">Четвер</div>
+        <div class="header" style="grid-area: fri">П'ятниця</div>
+        <div class="hour" style="grid-area: t1">10:30</div>
+        <div class="smp" style="grid-area: a1">СМП</div>
+        <div class="english" style="grid-area: b1">Англійська</div>
+        <div class="security" style="grid-area: c1">Безпека</div>
+        <div class="technology" style="grid-area: d1">Технології ПП</div>
+        <div class="smp" style="grid-area: e1">СМП</div>
+        <div class="hour" style="grid-area: t2">12:10</div>
+        <div class="smp" style="grid-area: a2">СМП</div>
+        <div class="security" style="grid-area: b2">Безпека</div>
+        <div class="technology" style="grid-area: c2">Технології ПП</div>
+        <div class="english" style="grid-area: d2">Англійська</div>
+        <div class="security" style="grid-area: e2">Безпека</div>
+        <div class="hour" style="grid-area: t3">13:50</div>
+        <div class="polish" style="grid-area: a3">Польська</div>
+        <div class="empty" style="grid-area: b3">—</div>
+        <div class="technology" style="grid-area: c3">Технології ПП</div>
+        <div class="smp" style="grid-area: d3">СМП</div>
+        <div class="empty" style="grid-area: e3">—</div>
     </div>
 </body>
 </html>
